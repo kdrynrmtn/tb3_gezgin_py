@@ -1,4 +1,4 @@
-image: oda.pgm
+image: map.pgm
 mode: trinary
 resolution: 0.05
 origin: [-3.09, -4.63, 0]
